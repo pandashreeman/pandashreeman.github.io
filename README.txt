@@ -1,27 +1,16 @@
-# Shreeman Panda — New Portfolio
+Shreeman Panda Portfolio
 
-This folder contains a fresh dark-themed responsive portfolio.
+Files:
+- index.html: portfolio page
+- style.css: design and responsive layout
+- script.js: interactive behavior
+- assets/profile.jpg: profile photo
+- assets/Shreeman_Panda_Resume.pdf: downloadable resume
 
-## Files
-- `index.html` — portfolio content
-- `style.css` — design and responsive styling
-- `script.js` — mobile navigation, reveal animation, and current year
+To update GitHub Pages:
+1. Copy these files and the assets folder into your portfolio repository folder.
+2. Run git add .
+3. Run git commit -m "Add profile photo and resume"
+4. Run git push
 
-## Replace your GitHub Pages website
-
-1. Download and extract `new_shreeman_portfolio.zip`.
-2. Copy `index.html`, `style.css`, and `script.js` into your existing local portfolio folder:
-   `D:\Shreeman_Panda_Portfolio`
-3. Replace the old files when Windows asks.
-4. Open the folder in VS Code and check the three files.
-5. In the terminal, run:
-
-```powershell
-git add index.html style.css script.js
-git commit -m "Replace portfolio with new dark design"
-git push
-```
-
-6. Wait a few minutes, then open `https://pandashreeman.github.io/` and press `Ctrl + F5`.
-
-The GitHub repository and portfolio URL stay the same. This replaces the website's files; it does not delete the repository.
+GitHub Pages URL: https://pandashreeman.github.io/
